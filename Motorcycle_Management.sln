@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Motorcycle_Management", "Motorcycle_Management.csproj", "{A79F9C8A-1ACE-4CDB-B9F2-96F28E5D4F2B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A79F9C8A-1ACE-4CDB-B9F2-96F28E5D4F2B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A79F9C8A-1ACE-4CDB-B9F2-96F28E5D4F2B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A79F9C8A-1ACE-4CDB-B9F2-96F28E5D4F2B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A79F9C8A-1ACE-4CDB-B9F2-96F28E5D4F2B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EB891C2E-1C0A-48B3-84DD-473BE585D19B}
+	EndGlobalSection
+EndGlobal
